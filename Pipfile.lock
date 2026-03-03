@@ -1845,11 +1845,12 @@
         },
         "pypdf": {
             "hashes": [
-                "sha256:dc035581664e0ad717e3492acebc1a5fc23dba759e788e3d4a9fc9b1a32e72c1",
-                "sha256:fe63f3f7d1dcda1c9374421a94c1bba6c6f8c4a62173a59b64ffd52058f846b1"
+                "sha256:07ba7f1d6e6d9aa2a17f5452e320a84718d4ce863367f7ede2fd72280349ab13",
+                "sha256:40bb2e2e872078655f12b9b89e2f900888bb505e88a82150b64f9f34fa25651d"
             ],
-            "markers": "python_version >= '3.6'",
-            "version": "==4.2.0"
+            "index": "pypi",
+            "markers": "python_version >= '3.9'",
+            "version": "==6.7.5"
         },
         "pypika": {
             "hashes": [
